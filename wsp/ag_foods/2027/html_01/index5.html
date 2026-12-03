@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AG Foods Great Grocery Giveaway</title>
+  <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="css/main.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.13.0/lottie.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+  <header>
+    <a id="mobile_menu" href="#!"><img src="imgs/bars-solid.svg"></a>
+    <div id="desktop_menu">
+      <a id="logo" href="javascript:;"><img src="imgs/logo.png"></a>
+      <div id="nav_right">
+        <a href="javascript:;">Game Account</a>
+        <a href="javascript:;">Log out</a>
+      </div>
+      <div id="nav_left">
+        <a href="javascript:;">Enter PINs</a>
+        <a href="javascript:;">How to Play</a>
+        <a href="javascript:;">Prizes & Winners</a>
+        <a href="javascript:;">Help</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="main" class="">
+    <div id="lottie"></div>
+  </section>
+  <section id="details" class="invis">
+    <h2>You’ve earned <span id="earned_entries"><span id="text_num"></span> sweepstakes entries</span> for your chance to WIN:</h2>
+    <div>
+      <img src="imgs/groceries_year.svg">
+      <img src="imgs/freezer_meat.svg">
+    </div>
+    <h3>plus, $50 Grocery Gift Certificates!</h3>
+    <div id="another_pin">
+      <h2>Enter Another PIN</h2>
+      <form>
+        <input type="text" placeholder="Enter your game PIN">
+        <button>Submit PIN  →</button>
+        <a id="findpin" href="javascript:;">Where do I find my PIN?</a>
+      </form>
+    </div>
+    <div id="bttm_nav">
+      <a href="javascript:;">Home</a> | <a href="javascript:;">Game Account</a>
+    </div>
+    <div id="more_tickets">
+      <h2>More tickets mean more chances to WIN!</h2>
+      <div id="giveaway_banner"><img src="imgs/giveaway.png"></div>
+      <div id="more_tickets_info">
+        <ol>
+          <li><strong>Get Tickets Every Time You Shop!</strong> Shop any participating store through February 13, 2027.</li>
+          <li><strong>Earn BONUS Game Tickets!</strong> Bonus ticket with every $20 spent!</li>
+          <li><strong>Find BONUS PINs!</strong> Follow us on Facebook and watch Bonus PINs for more chances to WIN!</li>
+        </ol>
+      </div>  
+    </div>
+  </section>
+  <footer>
+    <div id="footer_bonus"><img src="imgs/icn_fb.svg"> Watch for Bonus PINs on Facebook</div>
+    <div id="footer_nav"><a href="javascript:;">Official Rules</a> | <a href="javascript:;">Find a Location</a> | <a href="javascript:;">Privacy & Security</a> | <a href="javascript:;">Help</a></div>
+    <div id="footer_logos"><img src="imgs/logo_lc.png"><img src="imgs/logo_od.png"><img src="imgs/logo_cc.png"><img src="imgs/logo_cf.png"><img src="imgs/logo_kh.png"><img src="imgs/logo_fl.png"></div>
+    <div id="footer_info">No purchase necessary. Contest is open to legal residents in the Canadian provinces of British Columbia, Alberta, and Saskatchewan who are of the age of majority. Void elsewhere and where prohibited. Contest starts January 3, 2027 and ends February 13, 2027. For complete rules, prize details, odds, entry and eligibility requirements, or how to receive a ticket without purchase, see Official Rules.</div>
+  </footer>
+  <script>
+    let requestURL = 'js/data5.json';
+  </script>
+  <script src="js/main.js"></script>
+  <script>
+    let anim;
+    anim = lottie.loadAnimation({
+      container: document.getElementById('lottie'),
+      renderer: 'svg',
+      loop: false,
+      autoplay: true,
+      path: 'js/animation.json'
+    });
+  </script>
+</body>
+</html>
