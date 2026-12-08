@@ -1,0 +1,386 @@
+@font-face {
+    font-family: 'Antique Olive';
+    src: url('../fonts/antique_olive_nord.woff2') format('woff2');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color:  rgba(255, 255, 255, 0);
+}
+
+*:focus {
+    outline: none;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+  background: url(../imgs/pattern.svg) #fff;
+}
+
+header {
+    height: 100px;
+    padding: 0px 16px;
+    border-top: solid 4px #db4591;
+    background: #fff;
+    overflow: hidden;
+}
+
+header a {
+    font-size: 18px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+form {
+    margin: 0;
+    padding: 0;
+}
+
+button {
+    border: none;
+    display: block;
+    width: 100%;
+    height: 54px;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 52px;
+    margin: 16px 0 24px 0;
+    background: #FFE500;
+    box-shadow: 0px 4px 0px #000;
+    cursor: pointer;
+}
+
+input:not([type=checkbox]):not([type=radio]) {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+    padding: 12px 16px;
+    width: 100%;
+    border: solid 1.5px #3B0626;
+    border-radius: 10px;
+}
+
+::-webkit-input-placeholder {
+    color: #666666;
+    opacity: 1;
+    -webkit-transition: opacity .2s;
+    transition: opacity .2s;
+}
+
+:-moz-placeholder {
+    color: #666666;
+    opacity: 1;
+    -webkit-transition: opacity .2s;
+    transition: opacity .2s;
+}
+
+::-moz-placeholder {
+    color: #666666;
+    opacity: 1;
+    -webkit-transition: opacity .2s;
+    transition: opacity .2s;
+}
+
+:-ms-input-placeholder {
+    color: #666666;
+    opacity: 1;
+    -webkit-transition: opacity .2s;
+    transition: opacity .2s;
+}
+
+:focus::-webkit-input-placeholder {opacity: 0;}
+:focus:-moz-placeholder {opacity: 0;}
+:focus::-moz-placeholder {opacity: 0;}
+:focus:-ms-input-placeholder {opacity: 0;}
+
+#nav_left {
+    display: inline-block;
+    vertical-align: top;
+    height: 86px;
+}
+
+#nav_right {
+    float: right;
+    height: 86px;
+}
+
+#nav_left a, #nav_right a {
+    color: #3B0626;
+    font-size: 18px;
+    display: inline-block;
+    margin: 32px 0 0 32px;
+}
+
+header a:hover {
+    color: #FFCB2B;
+}
+
+#mobile_menu {
+    display: none;
+    margin-top: 12px;
+}
+
+footer {
+    color: #fff;
+    background: #db4591;
+    padding: 40px 24px 60px 24px;
+    text-align: center;
+}
+
+footer a {
+    font-weight: 700;
+    color: #fff;
+    font-size: 16px;
+    display: inline-block;
+    margin: 0 8px;
+    text-decoration: none;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+#footer_nav {
+    padding: 32px 0 24px 0;
+}
+
+#main {
+    position: relative;
+    min-height: 200px;
+    padding: 32px 8px;
+}
+
+#desktop_menu {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+#logo {
+    display: inline-block;
+    margin-top: 6px;
+}
+
+#logo img {
+    width: 220px;
+}
+
+#footer_bonus {
+    font-weight: 900;
+    font-size: 24px;
+    vertical-align: middle;
+}
+
+#footer_bonus img {
+    vertical-align: middle;
+    margin: -2px 6px 0 0;
+}
+
+#footer_logos {
+    display: inline-block;
+    background: #fff;
+    border-radius: 18px;
+    padding: 2px 32px 0 32px;
+}
+
+#footer_logos img {
+    height: 56px;
+    margin: 4px 8px;
+}
+
+#footer_info {
+    font-size: 14px;
+    padding: 24px 0 0 0;
+    max-width: 1280px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+#lottie {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#details {
+    opacity: 1;
+    max-width: 1320px;
+    padding: 0 20px 48px 20px;
+    margin: 0 auto;
+    text-align: center;
+    max-height: 1599px;
+    overflow: hidden;
+    transition: all 1s ease-in-out;
+}
+
+#details.invis {
+    padding: 0 20px 0px 20px;
+    max-height: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+#details h2 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#details h2 span {
+    font-family: "Anton", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    color: #af3774;
+}
+
+#details h3 {
+    font-size: 18px;
+    margin: 16px 0 32px 0;
+}
+
+#another_pin {
+    padding: 32px 32px 48px 32px;
+    border: solid 4px #EE3293;
+    max-width: 586px;
+    margin: 0 auto;
+    border-radius: 20px;
+}
+
+#another_pin h2 {
+    margin: 0 0 16px 0;
+    font-family: 'Antique Olive';
+    font-size: 32px;
+    line-height: 1.2;
+    text-align: center;
+    color: #3BC3E5;
+    text-shadow: -4px 4px 0px #000000;
+}
+
+#another_pin_ttl {
+    margin-bottom: 16px;
+}
+
+#findpin {
+    float: left;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 140%;
+    color: #FF0080;
+}
+
+#bttm_nav {
+    color: #FF0080;
+    padding: 24px 0;
+}
+
+#bttm_nav a {
+    font-weight: 700;
+    color: #FF0080;
+    margin: 0 4px;
+}
+
+#more_tickets {
+    padding: 32px;
+    border-radius: 24px;
+    color: #fff;
+    background: #93529E;
+    overflow: hidden;
+}
+
+#giveaway_banner {
+    float: left;
+    width: 24%;
+    text-align: right;
+}
+
+#giveaway_banner img {
+    width: 100%;
+    max-width: 200px;
+}
+
+#more_tickets_info {
+    font-size: 18px;
+    line-height: 28px;
+    float: left;
+    width: 74%;
+    text-align: left;
+    padding: 0 0 0 32px;
+}
+
+#more_tickets h2 {
+    margin: 0 0 16px 0;
+    font-family: 'Anton';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 135%;
+    text-align: center;
+    color: #F7E317;
+}
+
+.num5, .num10, .num15, .num25, .num50 {
+    display: none !important;
+}
+
+.en5 .num5, .en10 .num10, .en15 .num15, .en25 .num25, .en50 .num50 {
+    display: block !important;
+}
+
+#certificates img {
+    margin: 0 16px;
+}
+
+@media (max-width: 1070px) {
+    header {
+        height: 58px;
+        background: #db4591;
+        text-align: right;
+    }
+    #mobile_menu {
+        display: inline-block;
+    }
+    #logo, #desktop_menu {
+        display: none;
+    }
+    #footer_logos {
+        padding: 2px 0 0 0;
+    }
+    #footer_logos img {
+        margin: 4px 0px;
+    }
+}
+
+@media (max-width: 768px) {
+    #footer_logos img {
+        height: 50px;
+    }
+    #earned_entries {
+        display: block;
+    }
+    #giveaway_banner {
+        float: none;
+        width: 100%;
+        text-align: center;
+    }
+    #more_tickets_info {
+        float: none;
+        width: 100%;
+        padding: 0;
+    }
+    #another_pin {
+        padding: 24px 24px 48px 24px;
+    }
+    #another_pin h2 {
+        font-size: 28px;
+    }
+}
