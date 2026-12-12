@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AG Foods Great Grocery Giveaway</title>
+  <meta name="viewport" content="width=device-width, user-scalable=no, minimum-scale=1.0, maximum-scale=1.0">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    body{
+      background-color:#ffffff;
+      margin: 0px;
+      height: 100%;
+      overflow: hidden;
+    }
+    #lottie{
+      background-color:#ffffff;
+      max-width:375px;
+      margin: 0 auto;
+      display:block;
+      overflow: hidden;
+      transform: translate3d(0,0,0);
+      text-align: center;
+      opacity: 1;
+    }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bodymovin/5.13.0/lottie.min.js" type="text/javascript"></script>
+</head>
+
+<body>
+  <div id="lottie"></div>
+  <script>
+    let anim;
+    anim = lottie.loadAnimation({
+      container: document.getElementById('lottie'),
+      renderer: 'svg',
+      loop: false,
+      autoplay: true,
+      path: 'giveaway5.json'
+    });
+  </script>
+</body>
+</html>
